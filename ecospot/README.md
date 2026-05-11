@@ -1,6 +1,6 @@
 # ecospot
 
-A new Flutter project.
+New flutter proyect for the ecotourism initiative called EcoSpot
 
 ## Getting Started
 
